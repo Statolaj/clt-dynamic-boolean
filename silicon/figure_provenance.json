@@ -1,0 +1,14 @@
+{
+  "source_url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/179418109/pssr201800477_resubmission_manuscript.pdf",
+  "version": "author accepted manuscript",
+  "figure": 1,
+  "pdf_page_zero_based": 3,
+  "clip_points": [
+    70.8499984741211,
+    219.19000244140625,
+    437.25,
+    673.239990234375
+  ],
+  "source_sha256": "ab81b114b316b805f4a10951f196c5ce734fd33a57d55b0c22c1b059eae458f1",
+  "operation": "Crop surrounding page text only; all eight original panels retained, no redrawing or recolouring."
+}

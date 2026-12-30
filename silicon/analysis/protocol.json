@@ -1,0 +1,104 @@
+{
+  "T": 1.5,
+  "seed": 20261111,
+  "cell_px": 2,
+  "pixel_mark": "empirical CDF, max rank ties",
+  "pilot": 512,
+  "calibration": 9999,
+  "evaluation": 1000,
+  "panels": {
+    "1.5": {
+      "box": [
+        32,
+        16,
+        252,
+        132
+      ],
+      "width": 220,
+      "height": 116,
+      "n": 93,
+      "guard_px": 10
+    },
+    "2": {
+      "box": [
+        352,
+        16,
+        572,
+        132
+      ],
+      "width": 220,
+      "height": 116,
+      "n": 82,
+      "guard_px": 26
+    },
+    "3": {
+      "box": [
+        32,
+        216,
+        252,
+        332
+      ],
+      "width": 220,
+      "height": 116,
+      "n": 50,
+      "guard_px": 28
+    },
+    "5": {
+      "box": [
+        352,
+        216,
+        572,
+        332
+      ],
+      "width": 220,
+      "height": 116,
+      "n": 69,
+      "guard_px": 26
+    },
+    "10": {
+      "box": [
+        32,
+        416,
+        252,
+        532
+      ],
+      "width": 220,
+      "height": 116,
+      "n": 70,
+      "guard_px": 28
+    },
+    "15": {
+      "box": [
+        352,
+        416,
+        572,
+        532
+      ],
+      "width": 220,
+      "height": 116,
+      "n": 26,
+      "guard_px": 28
+    }
+  },
+  "scale_nm_per_px": 8.695652173913043,
+  "scale_assumed_bar_width_px": 23,
+  "scale_bar_width_sensitivity_px": [
+    21,
+    25
+  ],
+  "scale_source": "Iandolo et al., DOI 10.1002/pssr.201800477, Figure 1 caption: 200 nm for all images",
+  "input_sha256": "18b77ae8513348fc75fb6a9dd87fb82fa4d9efeea4ca92a775e506d0dd8cde23",
+  "radius_multiplier": 1.0,
+  "revision": "Shared image clock for all observed and simulated disk and pixel statistics",
+  "edge_check": "same frozen inner rectangle as preceding analysis; raw radii",
+  "disk_pixel_comparison": {
+    "clock": "pixel mark of the 2 by 2 block containing each detected disk centre",
+    "interval": [
+      0.25,
+      0.75
+    ],
+    "radii": "raw_radius_px",
+    "reference_tests_clock": "Disk centres inherit the observed centre-block times; simulated centres receive a uniform permutation of paired observed radii and times.",
+    "interval_gap": "time integral of the absolute H0 difference divided by interval length"
+  }
+}

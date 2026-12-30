@@ -1,0 +1,6 @@
+-r requirements.txt
+# Original image input, source figure, optional detector and persistence checks
+Pillow==13.0.0
+PyMuPDF==1.26.6
+scikit-image==0.26.0
+gudhi==3.13.0
